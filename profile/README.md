@@ -5,12 +5,14 @@
   </picture>
 </h1>
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-eikelandin-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eikelandin)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/hUCSjDYNaa)
+OpenReloading is retired. Its projects continue at [RangeFoundry](https://github.com/RangeFoundry) and [LandinHaus](https://github.com/LandinHaus); the old repositories are gone, and their old web addresses forward to the new sites.
 
-Open-source software and hardware for sport shooters, hunters and reloaders. Use it, build it, change it.
+| Old repository | New home | Site |
+|---|---|---|
+| OpenReloading/Ballistics | [RangeFoundry/workbench](https://github.com/RangeFoundry/workbench) | [rangefoundry.github.io/workbench](https://rangefoundry.github.io/workbench/) |
+| OpenReloading/AutoLever | [RangeFoundry/autolever](https://github.com/RangeFoundry/autolever) | [rangefoundry.github.io/autolever](https://rangefoundry.github.io/autolever/) |
+| OpenReloading/Feeder | [RangeFoundry/feeder](https://github.com/RangeFoundry/feeder) | [rangefoundry.github.io/feeder](https://rangefoundry.github.io/feeder/) |
+| OpenReloading/BuildGuide | [LandinHaus/buildguide](https://github.com/LandinHaus/buildguide) | [landinhaus.github.io/buildguide](https://landinhaus.github.io/buildguide/) |
+| OpenReloading/OpenBallistics (archived) | Its cartridge, bullet and target reference lives on in [RangeFoundry/workbench](https://github.com/RangeFoundry/workbench) | [rangefoundry.github.io/workbench/cartridges](https://rangefoundry.github.io/workbench/cartridges/) |
 
-- [Workbench](https://github.com/OpenReloading/Ballistics): a ballistics database with interior and exterior ballistics simulations. Open the [app](https://openreloading.github.io/Ballistics/) or its [docs](https://openreloading.github.io/Ballistics/docs/).
-- [Feeder](https://github.com/OpenReloading/Feeder): a parametric brass and bullet collator for reloading, with a [build guide](https://openreloading.github.io/Feeder/).
-- [AutoLever](https://github.com/OpenReloading/AutoLever): a pneumatic drive for the Lee APP reloading press, with a [build guide](https://openreloading.github.io/AutoLever/).
-- [BuildGuide](https://github.com/OpenReloading/BuildGuide): interactive build guides for hardware from one JSON file. See the [docs and examples](https://openreloading.github.io/BuildGuide/).
+Open new issues and pull requests in the new repositories.
